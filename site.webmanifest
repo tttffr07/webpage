@@ -1,0 +1,10 @@
+{
+  "name": "techfromrice — Independent Tech Tutor & Tech Tutorials",
+  "short_name": "techfromrice",
+  "description": "Independent tech tutorials on YouTube and freelance tech tutoring, courses, and workshops for Apple devices, based in Hong Kong and facilitated online worldwide. Not affiliated with Apple Inc.",
+  "lang": "en-GB",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#111111"
+}

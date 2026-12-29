@@ -1,0 +1,8 @@
+# File: public/robots.txt
+# Purpose: Instructs search engine crawlers that all public pages on
+#          techfromrice may be indexed and references the XML sitemap location.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://techfromrice.com/sitemap.xml
